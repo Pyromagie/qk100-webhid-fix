@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "QK100 Mk2 WebHID Fix",
+  "description": "Pads HID reports to the QK100 Mk2 to 64 bytes (qkcfg.com only).",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.qkcfg.com/*",
+        "https://qkcfg.com/*"
+      ],
+      "js": [
+        "pad.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
